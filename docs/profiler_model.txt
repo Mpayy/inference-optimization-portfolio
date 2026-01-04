@@ -1,0 +1,20 @@
+(venv) PS C:\Users\rifai\inference-optimization-portfolio\scripts> python profile_model.py
+Profiling FP32 model...
+STAGE:2026-01-02 18:26:28 13720:12148 ..\third_party\kineto\libkineto\src\ActivityProfilerController.cpp:314] Completed Stage: Warm Up
+STAGE:2026-01-02 18:26:29 13720:12148 ..\third_party\kineto\libkineto\src\ActivityProfilerController.cpp:320] Completed Stage: Collection
+STAGE:2026-01-02 18:26:29 13720:12148 ..\third_party\kineto\libkineto\src\ActivityProfilerController.cpp:324] Completed Stage: Post Processing
+---------------------------------  ------------  ------------  ------------  ------------  ------------  ------------
+                             Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg    # of Calls
+---------------------------------  ------------  ------------  ------------  ------------  ------------  ------------
+                  model_inference        14.34%      37.514ms       100.00%     261.598ms     261.598ms             1
+                     aten::conv2d         1.01%       2.636ms        64.42%     168.509ms       3.179ms            53
+                aten::convolution         1.43%       3.745ms        63.41%     165.873ms       3.130ms            53
+               aten::_convolution         0.61%       1.608ms        61.98%     162.128ms       3.059ms            53
+         aten::mkldnn_convolution        60.31%     157.763ms        61.36%     160.520ms       3.029ms            53
+                 aten::batch_norm         0.38%       1.007ms         6.41%      16.763ms     316.283us            53
+     aten::_batch_norm_impl_index         0.55%       1.448ms         6.02%      15.756ms     297.283us            53
+          aten::native_batch_norm         5.06%      13.225ms         5.41%      14.144ms     266.868us            53
+                      aten::relu_         1.00%       2.618ms         3.82%       9.981ms     203.694us            49
+                     aten::linear         0.10%     252.000us         3.52%       9.202ms       9.202ms             1
+---------------------------------  ------------  ------------  ------------  ------------  ------------  ------------
+Self CPU time total: 261.598ms

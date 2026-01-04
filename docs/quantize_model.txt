@@ -1,0 +1,22 @@
+(venv) PS C:\Users\rifai\inference-optimization-portfolio\scripts> python quantize_model.py
+--- STARTING OPTIMIZATION (FX MODE) ---
+1. Loading ResNet50 Baseline...
+2. Preparing Model (Tracing & Fusing)...
+C:\Users\rifai\inference-optimization-portfolio\venv\Lib\site-packages\torch\ao\quantization\observer.py:220: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+3. Calibrating with dummy data...
+4. Converting to INT8...
+   Conversion Success!
+
+--- BENCHMARK RESULTS (CPU i3-1215U) ---
+Measuring FP32 (Original)...
+--> Result: 96.56 ms
+Measuring INT8 (Quantized)...
+--> Result: 56.23 ms
+--------------------------------------------------
+Metric               | FP32       | INT8
+--------------------------------------------------
+Latency (ms)         | 96.56      | 56.23
+Size (MB)            | 97.79      | 24.95
+Speedup              | 1.0x       | 1.72x
+Compression          | 1.0x       | 3.92x

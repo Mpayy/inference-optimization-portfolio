@@ -1,0 +1,4 @@
+(venv) PS C:\Users\rifai\inference-optimization-portfolio\scripts> python prune_model.py
+Sparsity di conv1 sebelum: 0.00%
+Sparsity di conv1 setelah: 30.00%
+Inference Time setelah Pruning: 99.54 ms

@@ -1,0 +1,5 @@
+(venv) PS C:\Users\rifai\inference-optimization-portfolio\scripts> python export_openvino.py
+Optimizing for Intel Hardware via OpenVINO...
+
+--- OPENVINO RESULTS ---
+OpenVINO Latency: 2.86 ms (Avg per image)

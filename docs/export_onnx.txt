@@ -1,0 +1,6 @@
+(venv) PS C:\Users\rifai\inference-optimization-portfolio\scripts> python export_onnx.py
+Exporting to ONNX...
+Simplifying ONNX model...
+
+--- BENCHMARKING ONNX RUNTIME ---
+ONNX Latency: 1.38 ms (Avg per image)

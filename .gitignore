@@ -1,0 +1,20 @@
+# Python virtual environment
+venv/
+.env
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Large Models (Jangan upload file > 50MB)
+models/*.pth
+models/*.onnx
+
+# Datasets
+scripts/data/
+data/
+*.tar.gz
+
+# IDE settings
+.vscode/
+.idea/

@@ -1,0 +1,10 @@
+(venv) PS C:\Users\rifai\inference-optimization-portfolio\scripts> python quantize_onnx.py
+Quantizing ONNX model to INT8...
+WARNING:root:Please consider to run pre-processing before quantization. Refer to example: https://github.com/microsoft/onnxruntime-inference-examples/blob/main/quantization/image_classification/cpu/ReadMe.md
+Size FP32: 44.59 MB
+Size INT8: 11.20 MB
+
+--- RESULTS ---
+Latency FP32: 1.72 ms (Avg)
+Latency INT8: 2.67 ms (Avg)
+Speedup: 0.65x

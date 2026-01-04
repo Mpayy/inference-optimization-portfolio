@@ -1,0 +1,10 @@
+(venv) PS C:\Users\rifai\inference-optimization-portfolio\scripts> python architecture_comparison.py
+Loading models...
+Downloading: "https://download.pytorch.org/models/mobilenet_v2-7ebf99e0.pth" to C:\Users\rifai/.cache\torch\hub\checkpoints\mobilenet_v2-7ebf99e0.pth
+100.0%
+
+--- ARCHITECTURE COMPARISON ---
+ResNet50 (Heavyweight) Latency: 119.65 ms
+MobileNetV2 (Lightweight) Latency: 35.38 ms
+
+Kesimpulan: MobileNetV2 3.38x lebih cepat dari ResNet50 secara default.

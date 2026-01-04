@@ -1,0 +1,8 @@
+torch
+torchvision
+onnx==1.15.0
+onnxruntime==1.17.0
+onnx-simplifier==0.4.35
+opencv-python
+openvino==2023.3.0
+numpy<2.0

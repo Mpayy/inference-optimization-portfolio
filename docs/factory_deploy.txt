@@ -1,0 +1,14 @@
+(venv) PS C:\Users\rifai\inference-optimization-portfolio\scripts> python factory_deploy.py
+✅ Model resnet18_sim.onnx Loaded Successfully.
+
+--- Memulai Monitoring Kamera Pabrik ---
+Frame 1: Status=NORMAL | Total Latency=16.97ms
+Frame 2: Status=NORMAL | Total Latency=19.04ms
+Frame 3: Status=NORMAL | Total Latency=31.01ms
+Frame 4: Status=NORMAL | Total Latency=15.88ms
+Frame 5: Status=NORMAL | Total Latency=18.97ms
+Frame 6: Status=NORMAL | Total Latency=24.91ms
+Frame 7: Status=NORMAL | Total Latency=22.91ms
+Frame 8: Status=NORMAL | Total Latency=17.01ms
+Frame 9: Status=NORMAL | Total Latency=24.91ms
+Frame 10: Status=NORMAL | Total Latency=17.21ms

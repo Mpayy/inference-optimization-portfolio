@@ -1,0 +1,20 @@
+(venv) PS C:\Users\rifai\inference-optimization-portfolio\scripts> python knowledge_distillation.py
+Loading Models...
+Downloading: "https://download.pytorch.org/models/resnet18-f37072fd.pth" to C:\Users\rifai/.cache\torch\hub\checkpoints\resnet18-f37072fd.pth
+100.0%
+Preparing Data...
+Downloading https://www.cs.toronto.edu/~kriz/cifar-10-python.tar.gz to ./data\cifar-10-python.tar.gz
+100.0%
+Extracting ./data\cifar-10-python.tar.gz to ./data
+
+--- START DISTILLATION TRAINING ---
+Batch 0/13 | Loss: 5.8433
+Batch 2/13 | Loss: 4.9987
+Batch 4/13 | Loss: 5.5417
+Batch 6/13 | Loss: 5.2383
+Batch 8/13 | Loss: 4.8557
+Batch 10/13 | Loss: 5.3296
+Batch 12/13 | Loss: 4.6845
+
+Training Selesai dalam 23.88 detik.
+Student (ResNet18) sekarang memiliki 'pengetahuan' dari Teacher (ResNet50).

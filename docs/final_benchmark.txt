@@ -1,0 +1,14 @@
+(venv) PS C:\Users\rifai\inference-optimization-portfolio\scripts> python final_benchmark.py
+C:\Users\rifai\inference-optimization-portfolio\venv\Lib\site-packages\torch\ao\quantization\observer.py:220: UserWarning: Please use quant_min and quant_max to specify the range for observers.                     reduce_range will be deprecated in a future release of PyTorch.
+  warnings.warn(
+C:\Users\rifai\inference-optimization-portfolio\venv\Lib\site-packages\torch\ao\quantization\observer.py:1263: UserWarning: must run observer before calling calculate_qparams.                                    Returning default scale and zero point
+  warnings.warn(
+
+==================================================
+METRIC               | FP32 (Baseline) | INT8 (Optimized)
+--------------------------------------------------
+Latency (ms)         | 91.21           | 48.57
+Model Size (MB)      | 97.79           | 24.95
+Speedup              | 1.00x           | 1.88           x
+Reduction            | 0%              | 74.49          %
+==================================================
